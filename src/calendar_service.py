@@ -1,0 +1,2 @@
+SOURCE='https://agritech.tnau.ac.in/agriculture//agri_seasonandvarieties_rice.html'
+SEASONS=[{'name':'குறுவை / Kuruvai','months':[6,7],'sowing':'June–July','note':'District-specific; refer to TNAU guidance.'},{'name':'சம்பா / Samba','months':[8],'sowing':'August','note':'Varies by district and variety.'},{'name':'நவரை / Navarai','months':[12,1],'sowing':'December–January','note':'District-specific.'}]
