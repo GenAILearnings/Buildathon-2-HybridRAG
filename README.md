@@ -174,7 +174,7 @@ The earlier learning-project run reported **8 passing automated tests** for a sm
 
 ## Further documentation
 
-- [RTCFR prompt guide](prompts/RTCFR_PROMPT.md) and [JSON prompt specification](prompts/rtcfr_prompt.json)
-- [Learning guide and Q&A](docs/LEARNING_GUIDE.md)
-- [Technical design and evaluation](docs/TECHNICAL_DESIGN.md)
+- [RTCFR prompt guide](DOCUMENTATION/prompts/RTCFR_PROMPT.md) and [JSON prompt specification](DOCUMENTATION/prompts/rtcfr_prompt.json)
+- [Learning guide and Q&A](DOCUMENTATION/LEARNING_GUIDE.md)
+- [Technical design and evaluation](DOCUMENTATION/TECHNICAL_DESIGN.md)
 
