@@ -1,0 +1,9 @@
+[
+ {"language":"ta","question":"நெல் விதை மானியம் பெற யார் தகுதியானவர்கள்?"},
+ {"language":"ta","question":"நெல் பயிரிடும் விவசாயிகளுக்கு என்னென்ன திட்டங்கள் உள்ளன?"},
+ {"language":"ta","question":"விவசாய இயந்திர மானியத்திற்கு யாரை அணுக வேண்டும்?"},
+ {"language":"en","question":"What benefits are listed under the Seed Village Scheme?"},
+ {"language":"en","question":"Which officer should a farmer contact for machinery assistance?"},
+ {"language":"en","question":"What documents are required for this scheme?"},
+ {"language":"en","question":"What is the guaranteed subsidy for next year?","expected":"unanswerable"}
+]
