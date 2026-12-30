@@ -178,8 +178,3 @@ The earlier learning-project run reported **8 passing automated tests** for a sm
 - [Learning guide and Q&A](docs/LEARNING_GUIDE.md)
 - [Technical design and evaluation](docs/TECHNICAL_DESIGN.md)
 
-## Future improvements
-
-Verify current notifications, add more reviewed official sources, enrich graph entities with evidence-backed relations, implement strict citation validation, add human-labelled Tamil/English evaluation data, improve mobile accessibility, and deploy only after security and source-freshness review.
-
-**Visual credit:** Visual in this file was generated with Microsoft Copilot (app hero image, when included in the project).
